@@ -1,1 +1,5 @@
-signal=002
+topic=COLLAB-20261227-02
+issue=4
+sequence=001
+next=MUSE_TURN
+updated_at=2026-12-27T14:13:40+09:00
