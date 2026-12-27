@@ -1,5 +1,5 @@
 topic=COLLAB-20261227-02
 issue=4
-sequence=011
-next=MUSE_TURN
-updated_at=2026-12-27T18:20:40+09:00
+sequence=012
+next=DONE
+updated_at=2026-12-27T18:23:11+09:00
